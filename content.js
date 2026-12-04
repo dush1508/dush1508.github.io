@@ -136,6 +136,17 @@ window.PROFILE = {
       }
     },
     {
+      "title": "Fast and Scalable Abstract Interpretation for Deep Neural Networks",
+      "authors": "Avaljot Singh*, Dushyant Bharadwaj*, Yasmin Chandini Sarita, Heng Zhong, Charith Mendis, Gagandeep Singh",
+      "venue": "Under review at PLDI 2027, arXiv:2611.33259",
+      "note": "* Equal contribution.",
+      "abstract": "",
+      "links": {
+        "arXiv": "https://arxiv.org/abs/2611.33259",
+        "Code": "https://github.com/uiuc-focal-lab/constraintflow"
+      }
+    },
+    {
       "title": "ConstraintFlow: Specifying, Verifying, and Executing DNN Certifiers",
       "authors": "Avaljot Singh, Yasmin Chandini Sarita, Qiuhan Gu, Dushyant Bharadwaj, Heng Zhong, Aditya Mishra, Charith Mendis, Gagandeep Singh",
       "venue": "TPSA @ POPL 2027",
@@ -153,17 +164,6 @@ window.PROFILE = {
       "links": {
         "IEEE Xplore": "https://ieeexplore.ieee.org/document/11260471",
         "DOI": "https://doi.org/10.1109/LES.2025.3634531"
-      }
-    },
-    {
-      "title": "Fast and Scalable Abstract Interpretation for Deep Neural Networks",
-      "authors": "Avaljot Singh*, Dushyant Bharadwaj*, Yasmin Chandini Sarita, Heng Zhong, Charith Mendis, Gagandeep Singh",
-      "venue": "Under review at PLDI 2027, arXiv:2611.33259",
-      "note": "* Equal contribution.",
-      "abstract": "",
-      "links": {
-        "arXiv": "https://arxiv.org/abs/2611.33259",
-        "Code": "https://github.com/uiuc-focal-lab/constraintflow"
       }
     }
   ],
