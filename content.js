@@ -23,7 +23,7 @@ window.PROFILE = {
   "news": [
     {
       "date": "Nov 2026",
-      "text": "ConstraintFlow is on arXiv and will be presented at TPSA @ POPL 2027.",
+      "text": "**ConstraintFlow** — *Specifying, Verifying, and Executing DNN Certifiers* — is on arXiv and will be presented at **TPSA @ POPL 2027**.",
       "links": {
         "arXiv": "https://arxiv.org/abs/2612.00064",
         "code": "https://github.com/uiuc-focal-lab/constraintflow"
@@ -31,10 +31,17 @@ window.PROFILE = {
     },
     {
       "date": "Nov 2026",
-      "text": "Scepter is on arXiv.",
+      "text": "**Scepter** — *Fast and Scalable Abstract Interpretation for Deep Neural Networks* — is on arXiv.",
       "links": {
         "arXiv": "https://arxiv.org/abs/2611.33259",
         "code": "https://github.com/uiuc-focal-lab/constraintflow"
+      }
+    },
+    {
+      "date": "Aug 2026",
+      "text": "Organizing the UIUC Compiler Seminar for Fall 2026.",
+      "links": {
+        "seminar": "https://compilerseminar.web.illinois.edu/"
       }
     },
     {
@@ -44,7 +51,7 @@ window.PROFILE = {
     },
     {
       "date": "Jul 2026",
-      "text": "RuleFlow: Learning Reusable Program Transformations via LLM-Guided Rule Synthesis appears at COLM 2026.",
+      "text": "**RuleFlow** — *Learning Reusable Program Transformations via LLM-Guided Rule Synthesis* — is accepted at **COLM 2026**.",
       "links": {
         "paper": "https://openreview.net/forum?id=Zmh7XeI4h2",
         "code": "https://github.com/ADAPT-uiuc/RuleFlow"
@@ -52,7 +59,7 @@ window.PROFILE = {
     },
     {
       "date": "Jan 2026",
-      "text": "Organizing the UIUC Compiler Seminar in Spring and Fall 2026.",
+      "text": "Organizing the UIUC Compiler Seminar for Spring 2026.",
       "links": {
         "seminar": "https://compilerseminar.web.illinois.edu/"
       }
@@ -69,7 +76,12 @@ window.PROFILE = {
     },
     {
       "date": "Jun 2025",
-      "text": "Graduated in Computer Science from the University of California, Irvine.",
+      "text": "Honored to be inducted into Phi Beta Kappa, Mu Chapter.",
+      "links": {}
+    },
+    {
+      "date": "Jun 2025",
+      "text": "Graduated cum laude with a B.S. in Computer Science from the University of California, Irvine, completing the Campuswide Honors Collegium, the ICS Honors Program, and University Honors.",
       "links": {}
     }
   ],
@@ -80,17 +92,16 @@ window.PROFILE = {
       "projects": [
         {
           "title": "Scepter",
-          "description": "Scepter scales precise DNN certification by specializing certifiers to each network through a novel structural semantics. Certifying different properties of the same network repeats structural computation, which depends only on the network. Scepter performs this work once ahead of certification and produces a program of pure tensor operations, which it further optimizes through kernel fusion and static analysis. It handles networks with up to 153× more neurons than existing implementations, with up to 44× speedups and 2.6× less peak memory.",
-          "status": "Under review at PLDI 2027, arXiv:2611.33259",
+          "description": "Scepter makes abstract interpretation of neural networks fast and scalable. It separates the structural computation of an analysis from its numerical evaluation, emitting a reusable tensor program that can be compiled and memory-planned once and then run with different weights and input regions, while provably computing the same bounds as the general interpreter. It scales certifiers like DeepPoly to networks such as ResNet50 and VGG‑16.",
+          "status": "",
           "image": "assets/scepter-stage-bold.svg",
           "imageAlt": "An execution of tensor operations is split into descriptor computations performed before certification and a residual program that consumes every descriptor as a constant and processes payloads at run time.",
           "showImage": true,
           "links": {
-            "arXiv": "https://arxiv.org/abs/2611.33259",
+            "Under review at PLDI 2027": "https://arxiv.org/abs/2611.33259",
             "GitHub": "https://github.com/uiuc-focal-lab/constraintflow"
           },
-          "imageLink": "assets/scepter-stage-bold.svg",
-          "subtitle": "Fast and Scalable Abstract Interpretation for Deep Neural Networks"
+          "imageLink": "assets/scepter-stage-bold.svg"
         }
       ]
     },
@@ -109,12 +120,10 @@ window.PROFILE = {
             "COLM 2026": "https://openreview.net/forum?id=Zmh7XeI4h2",
             "GitHub": "https://github.com/ADAPT-uiuc/RuleFlow"
           },
-          "imageLink": "assets/ruleflow-diagram.pdf",
-          "subtitle": "Learning Reusable Program Transformations via LLM-Guided Rule Synthesis"
+          "imageLink": "assets/ruleflow-diagram.pdf"
         },
         {
           "title": "JUNO",
-          "subtitle": "Synthesizing Verified Compilers",
           "description": "JUNO synthesizes verified compilers for any domain-specific language. It first constructs a verified compiler through proof decomposition. It then searches the space of correct compilers through feedback-directed refinement, balancing compilation time, the runtime of the generated code, and token cost.",
           "status": "In progress",
           "showImage": false,
@@ -218,6 +227,7 @@ window.PROFILE = {
     "University of California, Irvine (UCI)": "https://ics.uci.edu/",
     "Campuswide Honors Collegium (CHC)": "https://catalogue.uci.edu/honors/",
     "ICS Honors Program": "https://ics.uci.edu/honors/",
-    "Phi Beta Kappa": "https://phibetakappa.uci.edu"
+    "Phi Beta Kappa": "https://phibetakappa.uci.edu",
+    "Campuswide Honors Collegium": "https://catalogue.uci.edu/honors/"
   }
 };
