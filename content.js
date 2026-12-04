@@ -31,7 +31,7 @@ window.PROFILE = {
     },
     {
       "date": "Nov 2026",
-      "text": "Scepter is on arXiv and under review at PLDI 2027.",
+      "text": "Scepter is on arXiv.",
       "links": {
         "arXiv": "https://arxiv.org/abs/2611.33259",
         "code": "https://github.com/uiuc-focal-lab/constraintflow"
@@ -81,7 +81,7 @@ window.PROFILE = {
         {
           "title": "Scepter",
           "description": "Scepter scales precise DNN certification by specializing certifiers to each network through a novel structural semantics. Certifying different properties of the same network repeats structural computation, which depends only on the network. Scepter performs this work once ahead of certification and produces a program of pure tensor operations, which it further optimizes through kernel fusion and static analysis. It handles networks with up to 153× more neurons than existing implementations, with up to 44× speedups and 2.6× less peak memory.",
-          "status": "Under review at PLDI 2027",
+          "status": "Under review at PLDI 2027, arXiv:2611.33259",
           "image": "assets/scepter-stage-bold.svg",
           "imageAlt": "An execution of tensor operations is split into descriptor computations performed before certification and a residual program that consumes every descriptor as a constant and processes payloads at run time.",
           "showImage": true,
@@ -158,7 +158,7 @@ window.PROFILE = {
     {
       "title": "Fast and Scalable Abstract Interpretation for Deep Neural Networks",
       "authors": "Avaljot Singh*, Dushyant Bharadwaj*, Yasmin Chandini Sarita, Heng Zhong, Charith Mendis, Gagandeep Singh",
-      "venue": "Under review at PLDI 2027",
+      "venue": "Under review at PLDI 2027, arXiv:2611.33259",
       "note": "* Equal contribution.",
       "abstract": "",
       "links": {
