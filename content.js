@@ -94,14 +94,14 @@ window.PROFILE = {
           "title": "Scepter",
           "description": "Scepter makes abstract interpretation of neural networks fast and scalable. It separates the structural computation of an analysis from its numerical evaluation, emitting a reusable tensor program that can be compiled and memory-planned once and then run with different weights and input regions, while provably computing the same bounds as the general interpreter. It scales certifiers like DeepPoly to networks such as ResNet50 and VGG‑16.",
           "status": "",
-          "image": "assets/scepter-stage-bold.svg",
-          "imageAlt": "An execution of tensor operations is split into descriptor computations performed before certification and a residual program that consumes every descriptor as a constant and processes payloads at run time.",
+          "image": "assets/scepter.png",
+          "imageAlt": "Timeline comparing general execution, which interleaves structural CPU work with numerical GPU kernels on every certification run, against Scepter, which performs all structural computation once per architecture before the numerical phase.",
           "showImage": true,
           "links": {
             "Under review at PLDI 2027": "https://arxiv.org/abs/2611.33259",
             "GitHub": "https://github.com/uiuc-focal-lab/constraintflow"
           },
-          "imageLink": "assets/scepter-stage-bold.svg"
+          "imageLink": "assets/scepter.png"
         }
       ]
     },
@@ -111,7 +111,7 @@ window.PROFILE = {
       "projects": [
         {
           "title": "RuleFlow",
-          "description": "RuleFlow automates the construction of rewrite rules, a ubiquitous optimization technique in compilers. LLMs propose rewrites for Pandas programs, and RuleFlow tests each one for correctness and speedup. It then generalizes the rewrites that pass into reusable rules through a neurosymbolic pipeline, and the compiler applies those rules without further LLM calls. On PandasBench, a suite of 102 real-world notebooks, RuleFlow produces code up to 4.3× faster than the previous state-of-the-art optimizer.",
+          "description": "RuleFlow synthesizes rewrite rules, a ubiquitous optimization technique in compilers. It discovers program transformations, checks that each one preserves semantics and improves performance, and generalizes the validated transformations into reusable rewrite rules that the compiler applies to new programs. On a suite of 102 real-world data-science notebooks, RuleFlow produces code up to 4.3× faster than the previous state-of-the-art optimizer.",
           "status": "",
           "image": "assets/ruleflow.png",
           "imageAlt": "RuleFlow architecture: SnippetGen discovers optimizations, RuleGen generalizes rewrite rules, and CodeGen applies them to test-time notebooks.",
