@@ -105,3 +105,35 @@ section{scroll-margin-top:24px}
 .talks a{margin-left:4px;font-size:14px}
 .talks time{color:var(--faint);font-size:14px;font-style:italic;white-space:nowrap;font-variant-numeric:tabular-nums}
 @media (max-width:620px){.talks li{flex-direction:column;gap:0}}
+
+/* Studio wall: the coloured light behind the Beatles in the Get Back sessions, sampled from the photo.
+   Delete this block to return to the plain background. */
+:root{--dim:transparent;--sheet:#d9dce1; /* flat silver */
+  --bg:#eff1f3;--border:#a0a6b0;--chip:#e6e8ec;--text:#171b24;--muted:#333a46;--faint:#3f4652;--accent:#0047d6;--accent-hover:#0033a0}
+html[data-theme=dark]{--sheet:rgba(17,19,24,.88);--dim:rgba(10,11,16,.58);--muted:#b0b7c2;--faint:#949dab}
+body::before{background:
+  linear-gradient(var(--dim),var(--dim)),
+  radial-gradient(38% 62% at 104% 14%,#bf4a24 0%,#c27242e6 38%,#c2784500 100%),
+  radial-gradient(34% 58% at -4% 26%,#c251c3 0%,#c05cbee0 40%,#c164ba00 100%),
+  radial-gradient(40% 48% at -2% 86%,#7059ae 0%,#8465add9 42%,#a578bd00 100%),
+  radial-gradient(34% 34% at 17% 62%,#e08fbd 0%,#d993bb00 100%),
+  radial-gradient(30% 36% at 88% 88%,#86dc9c 0%,#86c48c00 100%),
+  radial-gradient(42% 52% at 62% 12%,#76d0a4 0%,#84e09ecc 45%,#96e79c00 100%),
+  radial-gradient(46% 56% at 30% 16%,#bfe49b 0%,#b8e39c00 100%),
+  linear-gradient(#a9e59b 0%,#b4e39d 35%,#e2dca6 62%,#ecd0a6 100%)}
+/* Sheet starts at the very top of the page, so the wall shows only at the sides and below */
+.page{margin:0 auto 48px;padding:92px 44px 40px;background:var(--sheet);border-radius:0 0 18px 18px;box-shadow:0 12px 48px rgba(30,20,50,.22)}
+.topnav{top:18px;height:38px;align-items:center;padding:0 18px;border-radius:19px;background:var(--sheet)}
+.theme{z-index:5;border-color:transparent;background:var(--sheet)}
+@media (max-width:860px){.page{margin-left:16px;margin-right:16px}}
+@media (max-width:620px){
+  .topnav{position:absolute;top:18px;left:10px;right:auto;padding:0 18px;background:none}
+  .page{margin:0 10px 24px;padding:84px 18px 32px}
+}
+
+/* Name and section headings: Jost, a free Futura-style font close to the "Get Back" poster lettering */
+.header h1,h2{font-family:Jost,Futura,sans-serif;font-weight:700;letter-spacing:.01em}
+.header h1{font-size:50px;line-height:1.1}
+h2{font-size:28px}
+.avatar{width:168px;height:168px}
+@media (max-width:620px){.header{align-items:center}.header h1{font-size:34px}.avatar{width:128px;height:128px}}
