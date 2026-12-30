@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -12,11 +12,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Jost:wght@700&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=static-16">
-<script>try{if(localStorage.getItem("theme")==="light")document.documentElement.dataset.theme="light"}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=static-18">
 </head>
 <body>
-<button id="theme" class="theme" type="button" aria-label="Toggle dark theme" title="Toggle theme"><span class="icon-moon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span><span class="icon-sun"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span></button>
 <nav class="topnav" aria-label="Sections"><a href="#news">News</a><a href="#publications">Publications</a><a href="#talks">Talks</a></nav>
 <main class="page">
 
@@ -164,12 +162,7 @@
 </main>
 
 <script>
-// Dark-mode toggle and the [Abstract]/[BibTeX] panels. Everything else is plain HTML.
-document.getElementById("theme").addEventListener("click", function () {
-  var dark = document.documentElement.dataset.theme !== "dark";
-  document.documentElement.dataset.theme = dark ? "dark" : "light";
-  try { localStorage.setItem("theme", dark ? "dark" : "light"); } catch (e) {}
-});
+// The [Abstract]/[BibTeX] panels. Everything else is plain HTML.
 document.querySelectorAll(".pub-links button").forEach(function (btn) {
   btn.addEventListener("click", function () {
     var pub = btn.closest(".pub"), panel = document.getElementById(btn.getAttribute("aria-controls")), open = panel.hidden;
